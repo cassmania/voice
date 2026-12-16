@@ -1,0 +1,6 @@
+{
+  "name": "목소리 공방",
+  "description": "뻔하지 않은 개성 캐릭터 16종, AI 보이스 설계, 2인 티키타카 대화, 말투 각색, 한국어 발음 변환, 공간 음향 효과까지 한 번에 만드는 한국어 AI 음성 생성기.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
